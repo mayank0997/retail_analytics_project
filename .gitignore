@@ -4,3 +4,6 @@ retail_venv
 *.html
 *.Rmd
 .env
+.vscode
+__pycache__/
+.retail-sql/
